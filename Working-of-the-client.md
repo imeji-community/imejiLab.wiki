@@ -8,4 +8,4 @@ Our aim is to upload a set of .jpeg images directly from Matlab. The metadata as
 
 ## Code flow
 
-We start by parsing the excel sheet in [line 9](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L9).
+We start by parsing the excel sheet in [line 9](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L9). We filter out the Epidat-Id list in [line 10](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L10) and store it in a separate variable because it is the main value which is common in the caption and in excel sheet, hence it is used to identify correct metadata for the image.
