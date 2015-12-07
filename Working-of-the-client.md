@@ -14,5 +14,11 @@ Now we have to create an instance of Imeji which is done as follows
 
     api = py.pyimeji.api.Imeji();
 
-Here py at the beginning tells Matlab to call the Python libraries, pyimeji is a package inside python, api a script inside pyimeji and Imeji is a class inside api. This creates an api object for the user details given in the configuration file.
+Here py at the beginning tells Matlab to call the Python libraries, pyimeji is a package inside python, api a script inside pyimeji and Imeji is a class inside api. This creates an api object for the user specifications given in the configuration file.
+
+Next is to specify the metadata profile which is shown below
+
+    profile = py.dict(pyargs('id','krGDA8kbH9GdLAS','method','reference'));
+
+The profile id specified must be one to which user has access authorization. The id used in our example script is publicly availabe and hence usable by any user. The two methods avaialable are copy and reference. We have used the reference method as it does not change the statement and type URIs of metadata fields. This is important for uploading metadata in raw syntax. From [lines 33-38](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L33-L88) we specify the URIs for each individual metadata field.
 
