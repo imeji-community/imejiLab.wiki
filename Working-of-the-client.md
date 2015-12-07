@@ -25,3 +25,5 @@ The profile id specified must be one to which user has access authorization. The
 A new collection is created with the specified metadata profile in the following syntax
 
     collection = api.create('collection', pyargs('title','Title','profile',profile));
+
+This collection is now available for uploading images. From [lines 102-300](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L102-L300) metadata is parsed from the excel sheet for an individual image and stored in a variable called metadata. 
