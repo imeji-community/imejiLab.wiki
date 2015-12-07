@@ -14,4 +14,4 @@ and modify it to:
 
     res = method(self.service_url + '/rest' + path + '?syntax=raw', **kw)
 
- 
+# [Working of the client](https://github.com/imeji-community/imejiLab/wiki/Working-of-the-client)
