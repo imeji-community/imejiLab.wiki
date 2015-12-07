@@ -20,5 +20,5 @@ Next is to specify the metadata profile which is shown below
 
     profile = py.dict(pyargs('id','krGDA8kbH9GdLAS','method','reference'));
 
-The profile id specified must be one to which user has access authorization. The id used in our example script is publicly availabe and hence usable by any user. The two methods avaialable are copy and reference. We have used the reference method as it does not change the statement and type URIs of metadata fields. This is important for uploading metadata in raw syntax. From [lines 33-88](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L33-L88) we specify the URIs for each individual metadata field.
+The profile id specified must be one to which user has access authorization. The id used in our example script is publicly availabe and hence usable by any user. The two methods avaialable are copy and reference. We have used the reference method as it does not change the statement and type URIs of metadata fields. This is important for uploading metadata in raw syntax. From [lines 33-88](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L33-L88) the URIs are specified for each individual metadata field.
 
