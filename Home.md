@@ -1,6 +1,6 @@
 # ImejiLab
 
-ImejiLab is a Matlab based client for the RESTful Imeji API. It is currently in development phase. The present version is based upon the Python client for Imeji known as pyimeji. It uses the functionality of Matlab to call python libraries to interact with pyimeji and hence does not require any pre-requisite knowledge of Python programming language. 
+ImejiLab is a Matlab based client for the RESTful Imeji API. It is currently in development phase. The present version is based upon the python client for Imeji known as pyimeji. It uses the functionality of Matlab to call python libraries to interact with pyimeji and hence does not require any pre-requisite knowledge of python programming language. 
 
 # Installation
 
