@@ -13,3 +13,5 @@ This function implements the GET method for profile. A pre-requisite for this fu
 This function takes id of a metadata profile and returns a Matlab structure with JSON for the profile stored in it. It allows the user to have access to all metadata statement and type URIs which are important for making an upload in raw syntax format. The syntax for getting a profile is as follows:
 
     profile = Get_Profile( 'profile id' ) 
+
+The Matlab structure can be utilized to dynamically obtain the statement and type URIs of all the metadata fields. Since each metadata profile is unique so such a script will have to be designed differently for every metadata profile.  
