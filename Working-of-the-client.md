@@ -36,3 +36,6 @@ The path here is complete path to the image in the local directory and metadata 
 * Create another metadata profile from the imeji web application (or mark-down the id of another existing profile)
 * Change the metadata URIs accordingly at [lines 33-88](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L33-L88)
 
+
+## Use different excel schema fields
+* The script provides comments in the code, so you may reuse the code with small changes to match to your own excel fields
