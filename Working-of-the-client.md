@@ -26,7 +26,7 @@ A new collection is created with the specified metadata profile in the following
 
     collection = api.create('collection', pyargs('title','Title','profile',profile));
 
-This collection is now available for uploading images. From [lines 102-300](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L102-L300) metadata is parsed from the excel sheet for an individual image and stored in a variable called metadata. After that the image is uploaded as follows
+This collection is now available for uploading images. From [lines 102-300](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L102-L300) metadata is parsed from the excel sheet for an individual image and stored in a variable called metadata. The path variable defined in [line 303](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L303) needs to defined explicitly by the user. After that the image is uploaded as follows
 
     item = collection.add_item(pyargs('_file',path,'metadata',metadata));
 
