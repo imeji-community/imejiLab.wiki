@@ -31,3 +31,8 @@ This collection is now available for uploading images. From [lines 102-300](http
     item = collection.add_item(pyargs('_file',path,'metadata',metadata));
 
 The path here is complete path to the image in the local directory and metadata is the same as described above. This uploads the image specified by the path with the meatadata parsed from excel sheet to the collection which was created in the beginning.
+
+## Use different imeji metadata profile
+* Create another metadata profile from the imeji web application (or mark-down the id of another existing profile)
+* Change the metadata URIs accordingly at [lines 33-88](https://github.com/imeji-community/imejiLab/blob/master/Example-Script/ExampleScript.m#L33-L88)
+
